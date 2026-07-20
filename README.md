@@ -1,6 +1,5 @@
 <h1 align="center">Hi 👋, I'm Arslan Ayoub</h1>
-<h3 align="center">Senior Full-Stack Developer & AI Automation Engineer — Airtable · Softr · Make.com · GoHighLevel</h3>
-
+<h3 align="center">Airtable Consultant · Softr Expert · Full-Stack Developer & AI Automation Engineer</h3>
 <p align="center">
   <a href="https://arslanayoub.com">🌐 Portfolio</a> •
   <a href="https://arslanayoub.com/guides/">📚 250+ Guides</a> •
@@ -9,17 +8,21 @@
 
 ---
 
-I build web apps, custom CRMs, and automation systems that solve real business problems — for clients across the **US, UK & Europe**. Top Rated Plus on Upwork with a 100% Job Success score.
+I'm an **Airtable consultant and Softr expert** who helps companies design databases, client portals, and automation systems that solve real business problems — for clients across the **US, UK & Europe**. Top Rated Plus on Upwork with a 100% Job Success score and 9+ years of experience.
+
+> ✅ Currently available for new Airtable, Softr & automation projects.
 
 ### 🚀 What I do
-- **Full-Stack Development** — Laravel, React, Next.js, Node.js, Vue
-- **Airtable** — system design, portals & advanced automations
+
+- **Airtable** — database design, system architecture, portals & advanced automations
 - **Softr** — no-code client portals, member areas & apps
+- **Full-Stack Development** — Laravel, React, Next.js, Node.js, Vue
 - **Automation** — Make.com, n8n, Zapier & GoHighLevel
 - **AI Automation & Chatbots** — OpenAI, RAG, lead-gen & support bots
 - **APIs, integrations & payments** — REST/GraphQL, Stripe, PayPal
 
 ### 🛠️ Tech Stack
+
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white)
 ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat&logo=laravel&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=node.js&logoColor=white)
@@ -33,12 +36,15 @@ I build web apps, custom CRMs, and automation systems that solve real business p
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazon-aws&logoColor=white)
 
 ### 📌 Popular guides
+
 - [How to Hire an Airtable Developer](https://arslanayoub.com/guides/hire-an-airtable-developer/)
+- [Airtable Consultant for Hire](https://arslanayoub.com/guides/airtable-consultant/)
 - [Hire a Softr Developer](https://arslanayoub.com/guides/hire-a-softr-developer/)
 - [Hire a Make.com Expert](https://arslanayoub.com/guides/hire-a-make-com-expert/)
 - [AI Marketing Automation](https://arslanayoub.com/guides/ai-marketing-automation/)
 
 ### 📫 Connect
+
 [![Website](https://img.shields.io/badge/Website-arslanayoub.com-16D7B6?style=flat&logo=google-chrome&logoColor=white)](https://arslanayoub.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/arslanayoub)
 [![Upwork](https://img.shields.io/badge/Upwork-6FDA44?style=flat&logo=upwork&logoColor=white)](https://www.upwork.com/freelancers/arslanayoub)
